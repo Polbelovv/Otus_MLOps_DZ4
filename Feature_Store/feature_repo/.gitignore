@@ -1,0 +1,30 @@
+# Виртуальное окружение Python
+feast_env/
+venv/
+.env
+.venv/
+
+# Файлы баз данных Feast
+feature_repo/data/registry.db
+feature_repo/data/online_store.db
+*.db
+
+# Кеш Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Логи
+*.log
+
+# Временные файлы ОС
+.DS_Store
+Thumbs.db
